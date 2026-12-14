@@ -1,0 +1,11 @@
+# OS & editor files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Build & deployment
+.vercel
+node_modules/
+dist/
+.env
+.env.local

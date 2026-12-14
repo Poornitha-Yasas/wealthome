@@ -4,754 +4,361 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- 
-    - primary meta tags
-  -->
-  <title>Wealthome</title>
-  <meta name="title" content="Wealthome">
-  <meta name="description" content="This is a realestate website devloped by codewithsadee">
+  <!-- Primary Meta Tags -->
+  <title>Wealthome — Luxury Real Estate &amp; Architectural Homes</title>
+  <meta name="title" content="Wealthome — Luxury Real Estate & Architectural Homes">
+  <meta name="description" content="Discover curated luxury residences, architectural homes, and tailored renovation expertise with Wealthome. Search homes to buy, rent, or sell with interactive mortgage tools and private viewing scheduling.">
+  <meta name="author" content="Poornitha Yasas">
 
-  <!-- 
-    - favicon 
-  -->
-  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 
-  <!-- 
-    - google font link
-  -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- 
-    - google icon link
-  -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0" />
+  <!-- Material Symbols Rounded -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0">
 
-  <!-- 
-    - custom css link
-  -->
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!-- 
-    - custom js link
-  -->
+  <!-- Script -->
   <script src="./assets/js/script.js" defer></script>
-
-  <!-- 
-    - preload images
-  -->
-
 </head>
 <body>
 
-  <!-- 
-    - #HEADER
-  -->
-
+  <!-- #HEADER -->
   <header class="header" data-header>
     <div class="container">
 
-      <a href="#" class="logo">
-        <img src="./assets/images/logo.png" width="190" height="28" alt="wealthome">
+      <a href="#home" class="logo" aria-label="Wealthome Home">
+        <img src="./assets/images/logo.svg" width="196" height="32" alt="Wealthome">
       </a>
 
-      <nav class="navbar" data-navbar>
-
+      <nav class="navbar" data-navbar aria-label="Primary Navigation">
         <ul class="navbar-list">
-
           <li>
-            <a href="#" class="navbar-link label-medium active">Home</a>
+            <a href="#home" class="navbar-link label-medium active" data-nav-link>Home</a>
           </li>
-
           <li>
-            <a href="#" class="navbar-link label-medium">Rent</a>
+            <a href="#properties" class="navbar-link label-medium" data-nav-link data-nav-intent="buy">Buy</a>
           </li>
-
           <li>
-            <a href="#" class="navbar-link label-medium">Sell</a>
+            <a href="#properties" class="navbar-link label-medium" data-nav-link data-nav-intent="rent">Rent</a>
           </li>
-
           <li>
-            <a href="#" class="navbar-link label-medium">Buy</a>
+            <a href="#properties" class="navbar-link label-medium" data-nav-link data-nav-intent="sell">Sell</a>
           </li>
-
           <li>
-            <a href="#" class="navbar-link label-medium">About</a>
+            <a href="#about" class="navbar-link label-medium" data-nav-link>About</a>
           </li>
-
+          <li>
+            <a href="#stories" class="navbar-link label-medium" data-nav-link>Stories</a>
+          </li>
         </ul>
 
         <div class="navbar-wrapper">
-          <a href="#" class="btn-link label-medium">Login</a>
+          <button type="button" class="saved-nav-btn label-medium" data-open-saved aria-label="Open saved properties">
+            <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+            <span>Saved</span>
+            <span class="saved-count" data-saved-count>0</span>
+          </button>
 
-          <a href="#" class="btn btn-fill label-medium">Get Started</a>
+          <button type="button" class="btn btn-fill label-medium" data-open-contact="buy">
+            <span>Get Started</span>
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+          </button>
         </div>
-
       </nav>
 
-      <button class="nav-toggle-btn icon-btn" aria-label="toggle navbar" data-nav-toggler>
-        <span class="material-symbols-rounded open" aria-hidden="true">menu</span>
+      <div class="header-mobile-actions">
+        <button type="button" class="icon-btn mobile-saved-btn" data-open-saved aria-label="Open saved properties">
+          <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+          <span class="saved-badge" data-saved-count-mobile>0</span>
+        </button>
 
-        <span class="material-symbols-rounded close" aria-hidden="true">close</span>
-      </button>
+        <button type="button" class="nav-toggle-btn icon-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-nav-toggler>
+          <span class="material-symbols-rounded open" aria-hidden="true">menu</span>
+          <span class="material-symbols-rounded close" aria-hidden="true">close</span>
+        </button>
+      </div>
 
     </div>
   </header>
 
 
-
-
-
   <main>
     <article>
 
-      <!-- 
-        - #HERO
-      -->
-
-      <section class="hero">
+      <!-- #HERO -->
+      <section class="hero" id="home">
         <div class="container">
 
           <div class="hero-content">
 
-            <h1 class="headline-large hero-title">Find a place where you can be yourself.</h1>
+            <div class="hero-eyebrow label-medium">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Curated Luxury Residences &amp; Estates</span>
+            </div>
+
+            <h1 class="headline-large hero-title">Find a place where you can truly belong.</h1>
 
             <p class="body-large hero-text">
-              If you're looking for a place where you can be yourself, don't give up. Keep searching until you find a place that feels like home.
+              Explore architect-designed homes, waterfront estates, and private city residences with transparent valuations and dedicated advisory from first tour to closing.
             </p>
 
-            <form action="./" method="get" class="search-bar">
+            <form class="search-bar" id="hero-search-form" role="search" aria-label="Search properties">
 
               <label class="search-item">
                 <span class="label-medium label">Want to</span>
-
-                <select name="want-to" class="search-item-field body-medium">
-                  <option value="buy" selected>Buy</option>
-                  <option value="sell" >Sell</option>
-                  <option value="rent" >Rent</option>
+                <select name="intent" id="search-intent" class="search-item-field body-medium">
+                  <option value="all" selected>All Listings</option>
+                  <option value="buy">Buy</option>
+                  <option value="rent">Rent</option>
+                  <option value="sell">Recently Sold</option>
                 </select>
-
                 <span class="material-symbols-rounded" aria-hidden="true">real_estate_agent</span>
               </label>
 
               <label class="search-item">
                 <span class="label-medium label">Property type</span>
-
-                <select name="property-type" class="search-item-field body-medium">
-                  <option value="any" selected>Any</option>
-                  <option value="houses" >Houses</option>
-                  <option value="apartments" >Apartments</option>
-                  <option value="villa" >Villa</option>
-                  <option value="townhome" >Townhome</option>
-                  <option value="bungalow" >Bungalow</option>
-                  <option value="loft" >Loft</option>
+                <select name="category" id="search-category" class="search-item-field body-medium">
+                  <option value="any" selected>Any Type</option>
+                  <option value="house">House</option>
+                  <option value="villa">Villa</option>
+                  <option value="apartment">Apartment</option>
+                  <option value="townhome">Townhome</option>
+                  <option value="bungalow">Bungalow</option>
+                  <option value="loft">Loft</option>
                 </select>
-
                 <span class="material-symbols-rounded" aria-hidden="true">gite</span>
               </label>
 
               <label class="search-item">
-                <span class="label-medium label">Location</span>
-
-                <input type="text" name="location" placeholder="Street, City, Zip..." class="search-item-field body-medium">
-
+                <span class="label-medium label">Location or keyword</span>
+                <input
+                  type="text"
+                  name="location"
+                  id="search-location"
+                  placeholder="City, state, neighborhood..."
+                  autocomplete="off"
+                  class="search-item-field body-medium"
+                >
                 <span class="material-symbols-rounded" aria-hidden="true">location_on</span>
               </label>
 
               <button type="submit" class="search-btn">
                 <span class="material-symbols-rounded" aria-hidden="true">search</span>
-
                 <span class="label-medium">Search</span>
               </button>
 
             </form>
 
+            <div class="hero-metrics" aria-label="Wealthome highlights">
+              <div class="metric-item">
+                <span class="metric-value">$2.4B+</span>
+                <span class="metric-label">Portfolio Value</span>
+              </div>
+              <div class="metric-divider" aria-hidden="true"></div>
+              <div class="metric-item">
+                <span class="metric-value">1,200+</span>
+                <span class="metric-label">Families Housed</span>
+              </div>
+              <div class="metric-divider" aria-hidden="true"></div>
+              <div class="metric-item">
+                <span class="metric-value">4.9 / 5</span>
+                <span class="metric-label">Client Satisfaction</span>
+              </div>
+            </div>
+
           </div>
 
-          <img src="./assets/images/hero.png" width="816" height="659" role="presentation" class="hero-banner">
-
-          <img src="./assets/images/bg-pattern.png" width="1240" height="840" role="presentation" class="bg-pattern">
+          <img src="./assets/images/hero.png" width="816" height="659" alt="" role="presentation" class="hero-banner">
+          <img src="./assets/images/bg-pattern.svg" width="1240" height="840" alt="" role="presentation" class="bg-pattern">
 
         </div>
       </section>
 
 
-
-
-
-      <!-- 
-        - #PROPERTY SECTION
-      -->
-
-      <section class="section property" aria-labelledby="property-label">
+      <!-- #PROPERTY SECTION -->
+      <section class="section property" id="properties" aria-labelledby="property-label">
         <div class="container">
 
           <div class="title-wrapper">
-
             <div>
-              <h2 class="section-title headline-small">Best home in your city</h2>
-
+              <p class="section-subtitle title-medium">Featured Portfolio</p>
+              <h2 class="section-title headline-small" id="property-label">Best homes in your city</h2>
               <p class="section-text body-large">
-                Lorem ipsum dolor sit amet consectetur. In quisque scelerisque eget id facilisis. Aliquam in libero egestas at.
+                Handpicked residences vetted for architectural pedigree, natural light, and long-term neighborhood value.
               </p>
             </div>
 
-            <a href="#" class="btn btn-outline">
-              <span class="label-medium">Explore more</span>
-
+            <button type="button" class="btn btn-outline" data-open-contact="sell">
+              <span class="label-medium">List Your Property</span>
               <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
-            </a>
-
+            </button>
           </div>
 
-          <div class="property-list">
-
-            <div class="card">
-
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-1.jpg" width="585" height="390" alt="COVA Home Realty" class="img-cover">
-                </figure>
-
-                <span class="badge label-medium">New</span>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$710.68</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">COVA Home Realty</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  1901 Thornridge Cir. Shiloh, Hawaii 81063
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">3 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">2 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1430 sqft </span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
+          <!-- Filter Toolbar -->
+          <div class="filter-toolbar" aria-label="Property filters">
+            <div class="filter-tabs" role="tablist" aria-label="Filter by listing type">
+              <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-intent-tab="all">All</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-intent-tab="buy">Buy</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-intent-tab="rent">Rent</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-intent-tab="sell">Recently Sold</button>
             </div>
 
-            <div class="card">
+            <div class="filter-controls">
+              <span class="results-count label-medium" id="results-count" aria-live="polite">Showing 8 properties</span>
 
-              <div class="card-banner">
+              <label class="sort-select-wrap">
+                <span class="sr-only">Sort properties</span>
+                <select id="property-sort" class="sort-select label-medium">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="sqft-desc">Area: Largest First</option>
+                </select>
+                <span class="material-symbols-rounded" aria-hidden="true">expand_more</span>
+              </label>
 
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-2.jpg" width="585" height="390" alt="Exit Realty" class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$630.44</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">Exit Realty</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  2972 Westheimer Rd. Santa Ana, Illinois 85486
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">5 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">4 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1630 sqft </span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
+              <button type="button" class="btn-reset label-medium" id="reset-filters-btn" hidden>
+                <span class="material-symbols-rounded" aria-hidden="true">restart_alt</span>
+                <span>Reset</span>
+              </button>
             </div>
+          </div>
 
-            <div class="card">
+          <!-- Dynamic Property Grid -->
+          <div class="property-list" id="property-list" aria-live="polite"></div>
 
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-3.jpg" width="585" height="390" alt="The Real Estate Group" class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$475.22</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">The Real Estate Group</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  2118 Thornridge Cir. Syracuse, Connecticut 35624
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">8 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">5 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1240 sqft </span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
+          <!-- Empty State -->
+          <div class="empty-state" id="property-empty-state" hidden>
+            <div class="empty-state-icon" aria-hidden="true">
+              <span class="material-symbols-rounded">search_off</span>
             </div>
-
-            <div class="card">
-
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-4.jpg" width="585" height="390" alt="757 Realty" class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$576.28</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">757 Realty</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  4140 Parker Rd. Allentown, New Mexico 31134
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">6 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">6 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1260 sqft </span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
-            </div>
-
-            <div class="card">
-
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-5.jpg" width="585" height="390" alt="Beach Pros Realty Inc." class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$473.85</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">Beach Pros Realty Inc.</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  2715 Ash Dr. San Jose, South Dakota 83475
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">10 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">8 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">2350 sqft</span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
-            </div>
-
-            <div class="card">
-
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-6.jpg" width="585" height="390" alt="Keller Williams Elite Town Center" class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$105.55</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">Keller Williams Elite Town Center</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  3517 W. Gray St. Utica, Pennsylvania 57867
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">8 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">8 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1950 sqft</span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
-            </div>
-
-            <div class="card">
-
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-7.jpg" width="585" height="390" alt="All Pros Real Estate" class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$739.65</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">All Pros Real Estate</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  8502 Preston Rd. Inglewood, Maine 98380
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">4 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">4 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1580 sqft</span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
-            </div>
-
-            <div class="card">
-
-              <div class="card-banner">
-
-                <figure class="img-holder" style="--width: 585; --height: 390;">
-                  <img src="./assets/images/property-8.jpg" width="585" height="390" alt="FIT Realty" class="img-cover">
-                </figure>
-
-                <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                  <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                </button>
-
-              </div>
-
-              <div class="card-content">
-
-                <span class="title-large">$948.55</span>
-
-                <h3>
-                  <a href="#" class="title-small card-title">FIT Realty</a>
-                </h3>
-
-                <address class="body-medium card-text">
-                  4517 Washington Ave. Manchester, Kentucky 39495
-                </address>
-
-                <div class="card-meta-list">
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                    <span class="meta-text label-medium">3 Bed</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                    <span class="meta-text label-medium">2 Bath</span>
-                  </div>
-
-                  <div class="meta-item">
-                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                    <span class="meta-text label-medium">1120 sqft</span>
-                  </div>
-                  
-                </div>
-
-              </div>
-
-            </div>
-
+            <h3 class="title-large">No matching residences found</h3>
+            <p class="body-medium">Try broadening your location keyword or resetting the property type filter.</p>
+            <button type="button" class="btn btn-fill label-medium" id="empty-reset-btn">
+              <span>Show All Properties</span>
+            </button>
           </div>
 
         </div>
       </section>
 
 
-
-
-
-      <!-- 
-        - #FEATURE
-      -->
-
-      <section class="section feature" aria-labelledby="feature-label">
+      <!-- #FEATURE 1 -->
+      <section class="section feature" id="about" aria-labelledby="feature-label">
         <div class="container">
 
           <figure class="feature-banner">
-            <img src="./assets/images/feature-banner-1.jpg" width="1020" height="690" loading="lazy"  alt="feature banner" class="img-cover">
+            <img src="./assets/images/feature-banner-1.jpg" width="1020" height="690" loading="lazy" alt="Modern luxury home exterior with landscaped gardens" class="img-cover">
           </figure>
 
           <div class="feature-content">
+            <p class="section-subtitle title-medium">Design &amp; Craftsmanship</p>
 
             <h2 class="headline-medium" id="feature-label">
               We Specialize In Quality Home Renovations
             </h2>
 
             <p class="body-large feature-text">
-              Looking to renovate your home to reflect your style and personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you’ll love. From design to execution.
+              Transforming a residence into an enduring sanctuary takes architectural vision and meticulous execution. Our in-house studio pairs contemporary smart-home systems with timeless natural materials.
             </p>
 
             <ul class="feature-list">
-
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Smart Home</span>
+                <span class="body-medium">Integrated Smart Home Automation</span>
               </li>
 
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Beautiful Scene Around</span>
+                <span class="body-medium">Curated Landscape Architecture</span>
               </li>
 
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Exceptional lifestyle</span>
+                <span class="body-medium">Energy-Efficient Envelope Upgrades</span>
               </li>
 
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Complete 24/7 Security</span>
+                <span class="body-medium">24/7 Perimeter &amp; Access Security</span>
               </li>
-
             </ul>
 
+            <button type="button" class="btn btn-outline feature-cta" data-open-contact="buy">
+              <span class="label-medium">Book Design Consultation</span>
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+            </button>
           </div>
 
         </div>
       </section>
 
 
+      <!-- #FEATURE 2 -->
       <section class="section feature feature-2" aria-labelledby="feature-label-2">
         <div class="container">
 
           <figure class="feature-banner">
-            <img src="./assets/images/feature-banner-2.jpg" width="1020" height="690" loading="lazy"  alt="feature banner" class="img-cover">
+            <img src="./assets/images/feature-banner-2.jpg" width="1020" height="690" loading="lazy" alt="Restored historic residence interior with custom millwork" class="img-cover">
           </figure>
 
           <div class="feature-content">
+            <p class="section-subtitle title-medium">Heritage Preservation</p>
 
             <h2 class="headline-medium" id="feature-label-2">
-              We Are Experts In Historic Home Renovations
+              We Are Experts In Historic Home Restorations
             </h2>
 
             <p class="body-large feature-text">
-              Looking to renovate your home to reflect your style and personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you’ll love. From design to execution.
+              Historic properties carry character that cannot be replicated. Our preservation specialists honor original facades, millwork, and stonework while elevating structural, mechanical, and acoustic comfort for modern living.
             </p>
 
             <ul class="feature-list">
-
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Smart Home</span>
+                <span class="body-medium">Period-Accurate Millwork &amp; Masonry</span>
               </li>
 
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Beautiful Scene Around</span>
+                <span class="body-medium">Landmark Approval &amp; Permitting</span>
               </li>
 
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Exceptional lifestyle</span>
+                <span class="body-medium">Discreet Climate &amp; Acoustic Systems</span>
               </li>
 
-              <li class="feautre-item">
+              <li class="feature-item">
                 <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
-
-                <span class="body-medium">Complete 24/7 Security</span>
+                <span class="body-medium">Dedicated Project Stewardship</span>
               </li>
-
             </ul>
-
           </div>
 
         </div>
       </section>
 
 
-
-
-
-      <!-- 
-        - #VIDEO
-      -->
-
-      <section class="section video">
+      <!-- #VIDEO TOUR -->
+      <section class="section video" aria-labelledby="video-tour-label">
         <div class="container">
 
-          <div class="video-card">
-            <button class="play-btn" aria-label="play video">
+          <div class="video-card" data-open-video role="button" tabindex="0" aria-label="Play architectural video tour">
+            <div class="video-card-content">
+              <span class="video-pill label-medium">Virtual Walkthrough</span>
+              <h2 class="headline-small video-title" id="video-tour-label">Step Inside Our Flagship Estates</h2>
+              <p class="body-medium video-subtitle">Take a 4-chapter architectural preview of our finest waterfront and hillside homes.</p>
+            </div>
+
+            <button type="button" class="play-btn" aria-label="Play video tour" data-open-video>
               <span class="material-symbols-rounded" aria-hidden="true">play_arrow</span>
             </button>
           </div>
@@ -760,72 +367,53 @@
       </section>
 
 
-
-
-
-
-      <!-- 
-        - #STORY
-      -->
-
-      <section class="section story">
+      <!-- #STORY -->
+      <section class="section story" id="stories" aria-labelledby="story-label">
         <div class="container">
 
           <div class="title-wrapper">
-
             <div>
-              <p class="section-subtitle title-medium">Our Customers</p>
+              <p class="section-subtitle title-medium">Client Stories</p>
 
-              <h2 class="section-title headline-medium">We Help 1000+ Family Find Their True Home</h2>
+              <h2 class="section-title headline-medium" id="story-label">We Helped 1,200+ Families Find Their True Home</h2>
 
-              <ul class="avatar-list">
-
+              <ul class="avatar-list" aria-label="Recent homeowners">
                 <li class="avatar">
-                  <img src="./assets/images/avatar-1.jpg" width="120" height="80" loading="lazy" alt="John smith" class="img-cover">
+                  <img src="./assets/images/avatar-1.jpg" width="120" height="80" loading="lazy" alt="Homeowner Marcus Reed" class="img-cover">
                 </li>
-
                 <li class="avatar">
-                  <img src="./assets/images/avatar-2.jpg" width="120" height="80" loading="lazy" alt="Jane smith" class="img-cover">
+                  <img src="./assets/images/avatar-2.jpg" width="120" height="80" loading="lazy" alt="Homeowner Elena Vance" class="img-cover">
                 </li>
-
                 <li class="avatar">
-                  <img src="./assets/images/avatar-3.jpg" width="120" height="80" loading="lazy" alt="John smith" class="img-cover">
+                  <img src="./assets/images/avatar-3.jpg" width="120" height="80" loading="lazy" alt="Homeowner David Chen" class="img-cover">
                 </li>
-
                 <li class="avatar">
-                  <img src="./assets/images/avatar-4.jpg" width="120" height="80" loading="lazy" alt="Jane smith" class="img-cover">
-
+                  <img src="./assets/images/avatar-4.jpg" width="120" height="80" loading="lazy" alt="Homeowner Sofia Patel" class="img-cover">
                   <div class="overlay-content">
                     <span class="label-medium">99+</span>
                   </div>
                 </li>
-
               </ul>
             </div>
 
-            <a href="#" class="btn btn-outline">
-              <span class="label-medium">View All Stories</span>
-
+            <button type="button" class="btn btn-outline" data-open-contact="buy">
+              <span class="label-medium">Start Your Journey</span>
               <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
-            </a>
-
+            </button>
           </div>
 
-          <ul class="story-list">
+          <ul class="story-list" id="story-list">
 
-            <li class="story-card" style="background-image: url('./assets/images/story-1.jpg')">
-              <a href="#" class="overlay-content">
-
+            <li class="story-card" style="background-image: url('./assets/images/story-1.jpg')" data-story-id="1">
+              <button type="button" class="overlay-content" aria-label="Read Chris Traeger's story">
                 <div>
                   <h3 class="title-small">Chris Traeger</h3>
-
-                  <div class="rating-wrapper">
+                  <div class="rating-wrapper" aria-label="5 out of 5 stars">
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
-
                     <data class="title-small rating-text" value="5">5.0</data>
                   </div>
                 </div>
@@ -833,23 +421,19 @@
                 <figure class="card-avatar">
                   <img src="./assets/images/story-avatar-1.jpg" width="56" height="56" loading="lazy" alt="Chris Traeger" class="img-cover">
                 </figure>
-
-              </a>
+              </button>
             </li>
 
-            <li class="story-card" style="background-image: url('./assets/images/story-2.jpg')">
-              <a href="#" class="overlay-content">
-
+            <li class="story-card" style="background-image: url('./assets/images/story-2.jpg')" data-story-id="2">
+              <button type="button" class="overlay-content" aria-label="Read Duke Silver's story">
                 <div>
                   <h3 class="title-small">Duke Silver</h3>
-
-                  <div class="rating-wrapper">
+                  <div class="rating-wrapper" aria-label="5 out of 5 stars">
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
-
                     <data class="title-small rating-text" value="5">5.0</data>
                   </div>
                 </div>
@@ -857,23 +441,19 @@
                 <figure class="card-avatar">
                   <img src="./assets/images/story-avatar-2.jpg" width="56" height="56" loading="lazy" alt="Duke Silver" class="img-cover">
                 </figure>
-
-              </a>
+              </button>
             </li>
 
-            <li class="story-card" style="background-image: url('./assets/images/story-3.jpg')">
-              <a href="#" class="overlay-content">
-
+            <li class="story-card" style="background-image: url('./assets/images/story-3.jpg')" data-story-id="3">
+              <button type="button" class="overlay-content" aria-label="Read Tsukasa Aoi's story">
                 <div>
                   <h3 class="title-small">Tsukasa Aoi</h3>
-
-                  <div class="rating-wrapper">
+                  <div class="rating-wrapper" aria-label="5 out of 5 stars">
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
-
                     <data class="title-small rating-text" value="5">5.0</data>
                   </div>
                 </div>
@@ -881,23 +461,19 @@
                 <figure class="card-avatar">
                   <img src="./assets/images/story-avatar-3.jpg" width="56" height="56" loading="lazy" alt="Tsukasa Aoi" class="img-cover">
                 </figure>
-
-              </a>
+              </button>
             </li>
 
-            <li class="story-card" style="background-image: url('./assets/images/story-4.jpg')">
-              <a href="#" class="overlay-content">
-
+            <li class="story-card" style="background-image: url('./assets/images/story-4.jpg')" data-story-id="4">
+              <button type="button" class="overlay-content" aria-label="Read Freida Varnes's story">
                 <div>
                   <h3 class="title-small">Freida Varnes</h3>
-
-                  <div class="rating-wrapper">
+                  <div class="rating-wrapper" aria-label="5 out of 5 stars">
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
-
                     <data class="title-small rating-text" value="5">5.0</data>
                   </div>
                 </div>
@@ -905,23 +481,19 @@
                 <figure class="card-avatar">
                   <img src="./assets/images/story-avatar-4.jpg" width="56" height="56" loading="lazy" alt="Freida Varnes" class="img-cover">
                 </figure>
-
-              </a>
+              </button>
             </li>
 
-            <li class="story-card" style="background-image: url('./assets/images/story-5.jpg')">
-              <a href="#" class="overlay-content">
-
+            <li class="story-card" style="background-image: url('./assets/images/story-5.jpg')" data-story-id="5">
+              <button type="button" class="overlay-content" aria-label="Read Carl Lorthner's story">
                 <div>
                   <h3 class="title-small">Carl Lorthner</h3>
-
-                  <div class="rating-wrapper">
+                  <div class="rating-wrapper" aria-label="5 out of 5 stars">
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
-
                     <data class="title-small rating-text" value="5">5.0</data>
                   </div>
                 </div>
@@ -929,23 +501,19 @@
                 <figure class="card-avatar">
                   <img src="./assets/images/story-avatar-5.jpg" width="56" height="56" loading="lazy" alt="Carl Lorthner" class="img-cover">
                 </figure>
-
-              </a>
+              </button>
             </li>
 
-            <li class="story-card" style="background-image: url('./assets/images/story-6.jpg')">
-              <a href="#" class="overlay-content">
-
+            <li class="story-card" style="background-image: url('./assets/images/story-6.jpg')" data-story-id="6">
+              <button type="button" class="overlay-content" aria-label="Read Marci Senter's story">
                 <div>
                   <h3 class="title-small">Marci Senter</h3>
-
-                  <div class="rating-wrapper">
+                  <div class="rating-wrapper" aria-label="5 out of 5 stars">
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
                     <span class="material-symbols-rounded" aria-hidden="true">star</span>
-
                     <data class="title-small rating-text" value="5">5.0</data>
                   </div>
                 </div>
@@ -953,8 +521,7 @@
                 <figure class="card-avatar">
                   <img src="./assets/images/story-avatar-6.jpg" width="56" height="56" loading="lazy" alt="Marci Senter" class="img-cover">
                 </figure>
-
-              </a>
+              </button>
             </li>
 
           </ul>
@@ -966,117 +533,71 @@
   </main>
 
 
-
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
+  <!-- #FOOTER -->
   <footer class="footer">
-    
     <div class="footer-top">
       <div class="container">
 
         <div class="footer-brand">
-          <a href="#" class="logo">
-            <img src="./assets/images/logo.png" width="190" height="28" alt="wealthome">
+          <a href="#home" class="logo" aria-label="Wealthome Home">
+            <img src="./assets/images/logo.svg" width="196" height="32" alt="Wealthome">
           </a>
 
           <p class="body-medium footer-text">
-            Lorem ipsum dolor sit amet consectetur. Non bibendum sit non congue pharetra pulvinar leo. Sed ut amet ipsum.
+            Wealthome connects discerning buyers, sellers, and architects with extraordinary residential properties and bespoke advisory across premier neighborhoods.
           </p>
         </div>
 
         <nav class="footer-nav" aria-labelledby="nav-label-1">
-          <p class="title-small footer-list-title" id="nav-label-1">Quick link</p>
-
+          <p class="title-small footer-list-title" id="nav-label-1">Explore</p>
           <ul class="footer-list">
-
-            <li>
-              <a href="#" class="body-medium footer-link">Home</a>
-            </li>
-
-            <li>
-              <a href="#" class="body-medium footer-link">Buy</a>
-            </li>
-
-            <li>
-              <a href="#" class="body-medium footer-link">Sell</a>
-            </li>
-
-            <li>
-              <a href="#" class="body-medium footer-link">Rent</a>
-            </li>
-
+            <li><a href="#home" class="body-medium footer-link">Home</a></li>
+            <li><a href="#properties" class="body-medium footer-link" data-nav-intent="buy">Buy a Home</a></li>
+            <li><a href="#properties" class="body-medium footer-link" data-nav-intent="rent">Rent a Home</a></li>
+            <li><a href="#properties" class="body-medium footer-link" data-nav-intent="sell">Recently Sold</a></li>
           </ul>
         </nav>
 
         <nav class="footer-nav" aria-labelledby="nav-label-2">
-          <p class="title-small footer-list-title" id="nav-label-2">Support</p>
-
+          <p class="title-small footer-list-title" id="nav-label-2">Company</p>
           <ul class="footer-list">
-
-            <li>
-              <a href="#" class="body-medium footer-link">About us</a>
-            </li>
-
-            <li>
-              <a href="#" class="body-medium footer-link">Contact us</a>
-            </li>
-
-            <li>
-              <a href="#" class="body-medium footer-link">Privacy Policy</a>
-            </li>
-
-            <li>
-              <a href="#" class="body-medium footer-link">Terms & Conditions</a>
-            </li>
-
+            <li><a href="#about" class="body-medium footer-link">Renovation Studio</a></li>
+            <li><a href="#stories" class="body-medium footer-link">Client Stories</a></li>
+            <li><button type="button" class="body-medium footer-link" data-open-contact="buy">Contact Us</button></li>
+            <li><button type="button" class="body-medium footer-link" data-open-saved>Saved Properties</button></li>
           </ul>
         </nav>
 
         <nav class="footer-nav" aria-labelledby="nav-label-3">
-          <p class="title-small footer-list-title" id="nav-label-3">Get in touch</p>
-
+          <p class="title-small footer-list-title" id="nav-label-3">Get in Touch</p>
           <ul class="footer-list">
-
             <li>
-              <a href="#" class="body-medium footer-link">hello@wealthome.com</a>
+              <a href="mailto:hello@wealthome.estate" class="body-medium footer-link">hello@wealthome.estate</a>
             </li>
-
             <li>
               <address class="address body-medium">
                 4140 Parker Rd. Allentown, New Mexico 31134
               </address>
             </li>
-
             <li>
-              
               <ul class="social-list">
-
                 <li>
-                  <a href="#" class="social-link">
-                    <img src="./assets/images/facebook.svg" alt="facebook">
+                  <a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Wealthome on Facebook">
+                    <img src="./assets/images/facebook.svg" width="24" height="24" alt="Facebook">
                   </a>
                 </li>
-
                 <li>
-                  <a href="#" class="social-link">
-                    <img src="./assets/images/twitter.svg" alt="twitter">
+                  <a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Wealthome on Twitter">
+                    <img src="./assets/images/twitter.svg" width="24" height="24" alt="Twitter">
                   </a>
                 </li>
-
                 <li>
-                  <a href="#" class="social-link">
-                    <img src="./assets/images/insta.svg" alt="instagram">
+                  <a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Wealthome on Instagram">
+                    <img src="./assets/images/insta.svg" width="24" height="24" alt="Instagram">
                   </a>
                 </li>
-
               </ul>
-
             </li>
-
           </ul>
         </nav>
 
@@ -1085,15 +606,261 @@
 
     <div class="footer-bottom">
       <div class="container">
-
         <p class="copyright body-medium">
-          Copyright 2023 codewithsadee
+          &copy; 2026 Wealthome. Crafted by <a href="https://github.com/Poornitha-Yasas" target="_blank" rel="noopener noreferrer" class="copyright-link">Poornitha Yasas</a>.
         </p>
-
       </div>
     </div>
-
   </footer>
-  
+
+
+  <!-- #SAVED PROPERTIES DRAWER -->
+  <div class="drawer-backdrop" id="saved-drawer-backdrop" hidden>
+    <aside class="drawer" id="saved-drawer" role="dialog" aria-modal="true" aria-labelledby="saved-drawer-title">
+      <div class="drawer-header">
+        <div>
+          <h2 class="title-large" id="saved-drawer-title">Saved Properties</h2>
+          <p class="body-small drawer-subtitle" id="saved-drawer-subtitle">0 homes saved to your shortlist</p>
+        </div>
+        <button type="button" class="icon-btn modal-close-btn" data-close-modal aria-label="Close saved properties">
+          <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="saved-drawer-list"></div>
+
+      <div class="drawer-footer">
+        <button type="button" class="btn-text-danger label-medium" id="clear-saved-btn" hidden>Clear All</button>
+        <button type="button" class="btn btn-fill label-medium" data-open-contact="buy">Schedule Private Tour</button>
+      </div>
+    </aside>
+  </div>
+
+
+  <!-- #PROPERTY DETAIL MODAL -->
+  <div class="modal-backdrop" id="property-modal-backdrop" hidden>
+    <div class="modal modal-lg" id="property-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button type="button" class="icon-btn modal-close-btn floating-close" data-close-modal aria-label="Close property details">
+        <span class="material-symbols-rounded" aria-hidden="true">close</span>
+      </button>
+
+      <div class="detail-layout">
+        <div class="detail-media">
+          <img src="./assets/images/property-1.jpg" alt="" id="detail-image" class="img-cover">
+          <span class="badge label-medium" id="detail-badge">For Sale</span>
+          <button type="button" class="icon-btn fav-btn detail-fav-btn" id="detail-fav-btn" aria-label="Toggle favorite">
+            <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+          </button>
+        </div>
+
+        <div class="detail-body">
+          <div class="detail-header">
+            <span class="detail-price headline-small" id="detail-price">$1,285,000</span>
+            <h2 class="title-large" id="detail-title">Property Title</h2>
+            <address class="body-medium detail-address" id="detail-address"></address>
+          </div>
+
+          <div class="detail-specs" id="detail-specs"></div>
+
+          <p class="body-medium detail-description" id="detail-description"></p>
+
+          <div class="detail-amenities" id="detail-amenities"></div>
+
+          <!-- Interactive Mortgage / Payment Calculator -->
+          <div class="mortgage-box" id="mortgage-box">
+            <div class="mortgage-header">
+              <h3 class="title-small" id="calculator-heading">Estimated Monthly Mortgage</h3>
+              <span class="mortgage-result title-large" id="mortgage-monthly">$5,940/mo</span>
+            </div>
+
+            <div class="mortgage-grid" id="mortgage-controls">
+              <label class="calc-field">
+                <div class="calc-label-row">
+                  <span class="label-medium">Down Payment</span>
+                  <span class="label-medium calc-val" id="down-payment-val">20%</span>
+                </div>
+                <input type="range" id="calc-down-payment" min="5" max="50" step="5" value="20">
+              </label>
+
+              <label class="calc-field">
+                <div class="calc-label-row">
+                  <span class="label-medium">Interest Rate</span>
+                  <span class="label-medium calc-val" id="interest-rate-val">6.25%</span>
+                </div>
+                <input type="range" id="calc-interest-rate" min="3.5" max="9.0" step="0.25" value="6.25">
+              </label>
+
+              <label class="calc-field">
+                <span class="label-medium">Loan Term</span>
+                <select id="calc-term" class="form-input">
+                  <option value="30" selected>30 Years Fixed</option>
+                  <option value="20">20 Years Fixed</option>
+                  <option value="15">15 Years Fixed</option>
+                </select>
+              </label>
+            </div>
+            <p class="body-small mortgage-note" id="mortgage-note">Principal &amp; interest estimate. Taxes and insurance not included.</p>
+          </div>
+
+          <!-- Schedule Viewing Form -->
+          <form class="viewing-form" id="schedule-viewing-form">
+            <h3 class="title-small">Schedule a Private Viewing</h3>
+            <div class="form-row">
+              <label class="form-field">
+                <span class="label-medium">Full Name</span>
+                <input type="text" name="name" required placeholder="Alex Morgan" class="form-input">
+              </label>
+              <label class="form-field">
+                <span class="label-medium">Email</span>
+                <input type="email" name="email" required placeholder="alex@example.com" class="form-input">
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="form-field">
+                <span class="label-medium">Preferred Date</span>
+                <input type="date" name="date" required class="form-input" id="viewing-date">
+              </label>
+              <label class="form-field">
+                <span class="label-medium">Tour Type</span>
+                <select name="tourType" class="form-input">
+                  <option value="In-Person Private Tour">In-Person Private Tour</option>
+                  <option value="Live Video Walkthrough">Live Video Walkthrough</option>
+                </select>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-fill label-medium btn-full">
+              <span class="material-symbols-rounded" aria-hidden="true">calendar_month</span>
+              <span>Request Viewing</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- #INTERACTIVE VIDEO TOUR MODAL -->
+  <div class="modal-backdrop" id="video-modal-backdrop" hidden>
+    <div class="modal modal-video" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="section-subtitle label-medium">Architectural Showcase</span>
+          <h2 class="title-large" id="video-modal-title">Wealthome Signature Tour</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close-btn" data-close-modal aria-label="Close video tour">
+          <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="video-stage">
+        <img src="./assets/images/video-card.jpg" alt="Architectural tour scene" id="tour-stage-image" class="tour-stage-img">
+        <div class="tour-stage-overlay">
+          <div class="tour-caption">
+            <span class="tour-chapter-tag label-medium" id="tour-chapter-tag">Chapter 1 of 4</span>
+            <h3 class="title-medium" id="tour-chapter-title">Grand Arrival &amp; Courtyard</h3>
+            <p class="body-medium" id="tour-chapter-desc">Double-height cedar soffits, limestone walkways, and seamless indoor-outdoor glass walls.</p>
+          </div>
+          <div class="tour-controls">
+            <button type="button" class="icon-btn" id="tour-play-toggle" aria-label="Pause tour slideshow">
+              <span class="material-symbols-rounded" aria-hidden="true">pause</span>
+            </button>
+            <div class="tour-progress-bar" aria-hidden="true">
+              <div class="tour-progress-fill" id="tour-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tour-chapters" id="tour-chapters" role="tablist" aria-label="Video tour chapters"></div>
+    </div>
+  </div>
+
+
+  <!-- #STORY DETAIL MODAL -->
+  <div class="modal-backdrop" id="story-modal-backdrop" hidden>
+    <div class="modal modal-sm" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="story-modal-name">
+      <button type="button" class="icon-btn modal-close-btn floating-close" data-close-modal aria-label="Close client story">
+        <span class="material-symbols-rounded" aria-hidden="true">close</span>
+      </button>
+
+      <div class="story-modal-hero">
+        <img src="./assets/images/story-1.jpg" alt="" id="story-modal-image" class="img-cover">
+      </div>
+      <div class="story-modal-body">
+        <div class="story-author-row">
+          <img src="./assets/images/story-avatar-1.jpg" width="56" height="56" alt="" id="story-modal-avatar" class="story-modal-avatar">
+          <div>
+            <h2 class="title-medium" id="story-modal-name">Client Name</h2>
+            <p class="body-small story-modal-location" id="story-modal-location">Location</p>
+          </div>
+        </div>
+        <blockquote class="body-large story-quote" id="story-modal-quote"></blockquote>
+        <button type="button" class="btn btn-fill label-medium btn-full" data-open-contact="buy">
+          <span>Work With Our Advisors</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- #CONTACT / GET STARTED MODAL -->
+  <div class="modal-backdrop" id="contact-modal-backdrop" hidden>
+    <div class="modal modal-sm" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="section-subtitle label-medium">Private Advisory</span>
+          <h2 class="title-large" id="contact-modal-title">Get Started with Wealthome</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close-btn" data-close-modal aria-label="Close contact dialog">
+          <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="contact-tabs" role="tablist" aria-label="Inquiry type">
+        <button type="button" class="contact-tab active" role="tab" aria-selected="true" data-contact-tab="buy">Buy / Rent Inquiry</button>
+        <button type="button" class="contact-tab" role="tab" aria-selected="false" data-contact-tab="sell">Sell / Valuation</button>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <input type="hidden" name="inquiryType" id="contact-inquiry-type" value="buy">
+
+        <label class="form-field">
+          <span class="label-medium">Full Name</span>
+          <input type="text" name="name" required placeholder="Jordan Avery" class="form-input">
+        </label>
+
+        <div class="form-row">
+          <label class="form-field">
+            <span class="label-medium">Email</span>
+            <input type="email" name="email" required placeholder="jordan@example.com" class="form-input">
+          </label>
+          <label class="form-field">
+            <span class="label-medium">Phone</span>
+            <input type="tel" name="phone" placeholder="+1 (555) 234-5678" class="form-input">
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span class="label-medium" id="contact-detail-label">Preferred Neighborhood &amp; Budget</span>
+          <input type="text" name="details" required placeholder="e.g., Coastal Villa, $1.2M - $1.8M" id="contact-detail-input" class="form-input">
+        </label>
+
+        <label class="form-field">
+          <span class="label-medium">Notes</span>
+          <textarea name="message" rows="3" placeholder="Tell us about your timeline or property requirements..." class="form-input form-textarea"></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-fill label-medium btn-full">
+          <span>Submit Request</span>
+          <span class="material-symbols-rounded" aria-hidden="true">send</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- #TOAST CONTAINER -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
 </body>
 </html>

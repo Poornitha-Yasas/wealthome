@@ -1,0 +1,18 @@
+<svg width="1240" height="840" viewBox="0 0 1240 840" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <pattern id="brick-grid" width="208" height="168" patternUnits="userSpaceOnUse">
+      <rect x="0.5" y="0.5" width="207" height="83" stroke="#6CA0F5" stroke-opacity="0.16" stroke-width="1"/>
+      <rect x="-103.5" y="84.5" width="207" height="83" stroke="#6CA0F5" stroke-opacity="0.16" stroke-width="1"/>
+      <rect x="104.5" y="84.5" width="207" height="83" stroke="#6CA0F5" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade-mask-grad" cx="0.6" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="white" stop-opacity="1"/>
+      <stop offset="75%" stop-color="white" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fade-mask">
+      <rect width="1240" height="840" fill="url(#fade-mask-grad)"/>
+    </mask>
+  </defs>
+  <rect width="1240" height="840" fill="url(#brick-grid)" mask="url(#fade-mask)"/>
+</svg>

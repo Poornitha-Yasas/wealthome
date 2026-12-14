@@ -1,0 +1,6 @@
+<svg width="196" height="32" viewBox="0 0 196 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wealthome">
+  <g transform="translate(0, 1)">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 21.4V17.6H16.4V21.4H21.2ZM15.1 21.4V17.6H10.3V21.4H15.1ZM15.1 22.7H10.3V26.5H15.1V22.7ZM16.4 22.7V26.5H21.2V22.7H16.4ZM34.4 16.3L30 12.7V1.5H20.5V4.8L15.7 0.9L0 16.3V28L15.7 12.4L34.4 28V16.3Z" fill="#FFFFFF"/>
+  </g>
+  <text x="44" y="23.5" fill="#FFFFFF" font-family="'Montserrat', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">wealthome</text>
+</svg>
